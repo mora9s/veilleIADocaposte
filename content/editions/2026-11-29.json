@@ -1,0 +1,46 @@
+{
+  "slug": "2026-11-29",
+  "kind": "daily",
+  "dateLabel": "29 novembre 2026",
+  "weekday": "Dimanche",
+  "editionNumber": 212,
+  "readingMinutes": 4,
+  "dek": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "originalTitle": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "summary": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+      "publishedAt": "2026-11-29T04:00:09.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "GTA 6 sur PC, Superintelligence et hypothèse de Riemann – le récap tech de la semaine",
+      "originalTitle": "GTA 6 sur PC, Superintelligence et hypothèse de Riemann – le récap tech de la semaine",
+      "summary": "Dans une semaine très axée Black Friday, le monde de la tech a fait parler de lui avec les récentes grandes découvertes de l'intelligence artificielle. En parallèle, la lutte pour faire tourner sur GTA 6 sur PC s'est accélérée : le jeu fonctionne désormais dans une version piratée et illégale.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2386809-gta-6-sur-pc-superintelligence-et-hypothese-de-riemann-le-recap-tech-de-la-semaine.html",
+      "publishedAt": "2026-11-28T15:13:00.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
+      "originalTitle": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
+      "summary": "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits, l'ingénierie et la vente. Le groupe dit n'avoir pris aucune décision sur d'autres mesures. En octobre, il faisait état d'environ 70 % de contributions de code en plus chez ses 40 000 développeurs depuis le début de l'année. Son plan de 2024, porté à 9 000 à 10 000 postes, a surtout reposé sur des départs volontaires, et l'effectif est passé de 107 602 à 110 650 équivalents temps plein entre fin 2023 et fin 2025. Deux des six membres du directoire partiront en mars : celui qui a dirigé le produit et l'ingénierie jusqu'en juin et celui qui supervise les ventes.",
+      "source": "ActuIA",
+      "category": "Actualité IA",
+      "url": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
+      "publishedAt": "2026-11-28T10:56:54.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-11-29T07:00:13.425Z"
+}
