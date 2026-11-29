@@ -1,0 +1,91 @@
+{
+  "slug": "hebdo-2026-11-29",
+  "kind": "weekly",
+  "publicationDate": "2026-11-29",
+  "periodStart": "2026-11-23",
+  "periodEnd": "2026-11-29",
+  "dateLabel": "29 novembre 2026",
+  "weekday": "Dimanche",
+  "editionNumber": 13,
+  "readingMinutes": 5,
+  "dek": "Les cinq signaux qui ont structuré l’actualité IA du 2026-11-23 au 2026-11-29.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "originalTitle": "Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit",
+      "summary": "A la faveur de l’affaire Jensen Huang, le patron du géant des semi-conducteurs, l’administration Trump a restreint l’accès des entreprises chinoises aux puces américaines, notamment via l’Asie du Sud-Est. Une nouvelle étape dans une stratégie d’endiguement dont l’efficacité reste débattue à Washington.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/11/29/apres-le-faux-depart-de-jensen-huang-de-nvidia-la-guerre-des-puces-entre-les-etats-unis-et-la-chine-se-durcit_6816220_3234.html",
+      "publishedAt": "2026-11-29T04:00:09.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Charles Ferguson, investisseur et actionnaire de Nvidia : « Jensen Huang est déconnecté de la réalité et son ego est tot",
+      "originalTitle": "Charles Ferguson, investisseur et actionnaire de Nvidia : « Jensen Huang est déconnecté de la réalité et son ego est tot",
+      "summary": "La réintégration du patron du leader mondial des puces électroniques, accusé d’avoir été manipulé par une Chinoise soupçonnée d’espionnage, est une « très mauvaise idée » pour la sécurité des Etats-Unis, explique, dans une tribune au « Monde », Charles Ferguson, investisseur et actionnaire de Nvidia.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/idees/article/2026/11/27/jensen-huang-le-pdg-de-nvidia-est-deconnecte-de-la-realite-et-son-ego-est-totalement-hors-de-controle_6815895_3232.html",
+      "publishedAt": "2026-11-27T16:00:01.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "« On a fait une erreur de facturation » : OpenAI corrige le tir, et vos quotas GPT-6.2 vont fondre jusqu’à 40 % plus vit",
+      "originalTitle": "« On a fait une erreur de facturation » : OpenAI corrige le tir, et vos quotas GPT-6.2 vont fondre jusqu’à 40 % plus vit",
+      "summary": "Pendant une semaine, les nouveaux modèles d'OpenAI ont semblé étonnamment généreux. C'était une erreur. En la corrigeant, l'entreprise fait fondre les quotas de ses abonnés jusqu'à 40 % plus vite, deux jours après avoir annoncé un quota unique pour ChatGPT et Codex.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2385489-on-a-fait-une-erreur-de-facturation-openai-corrige-le-tir-et-vos-quotas-gpt-6-2-vont-fondre-jusqua-40-plus-vite.html",
+      "publishedAt": "2026-11-26T14:47:30.000Z",
+      "accent": "orange"
+    },
+    {
+      "rank": 4,
+      "title": "OpenRouter durcit son option Zero Data Retention après l'enquête de Dragos",
+      "originalTitle": "OpenRouter durcit son option Zero Data Retention après l'enquête de Dragos",
+      "summary": "OpenRouter a exclu le 22 novembre 2026 trois fournisseurs d'inférence, sans les nommer, et retiré 125 endpoints de l'éligibilité Zero Data Retention (ZDR), après l'expérience de Dragos qui a glissé des secrets traçables dans environ deux millions de prompts. Phala décrit une intrusion sur un serveur qui servait DeepSeek V4 Flash 0731, Novita AI et Atlas Cloud des requêtes transmises à l'API officielle de MiniMax, Together AI une fuite d'échantillons de prompts après l'erreur d'un agent de codage. Phala, Novita et Atlas Cloud demandent de révoquer ou de renouveler les clés d'API et autres secrets passés dans les requêtes. L'accord de traitement des données d'OpenRouter présente la liste ZDR comme le reflet de la politique déclarée des fournisseurs, sans garantie de sa part ; le routeur annonce des tests continus.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/openrouter-durcit-son-option-zero-data-retention-apres-lenquete-de-dragos/",
+      "publishedAt": "2026-11-23T15:10:00.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 5,
+      "title": "Les prix de près d'un marchand sur deux échappent aux robots d'IA",
+      "originalTitle": "Les prix de près d'un marchand sur deux échappent aux robots d'IA",
+      "summary": "Fasterize a mesuré la préparation technique de 1 469 grands sites français face aux robots et aux agents d'IA. Chez près d'un marchand sur deux, des prix ou des stocks ne s'affichent qu'après exécution du JavaScript, que la plupart des robots d'IA n'exécutent pas, et trois sites sur quatre ont des formulaires qu'un agent ne sait pas remplir. Fin octobre, à un mois du Black Friday, des agents avaient déjà fait plus de deux cents ajouts au panier en six jours sur une centaine de sites, moins d'un sur dix mille.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/les-prix-de-pres-dun-marchand-sur-deux-echappent-aux-robots-dia/",
+      "publishedAt": "2026-11-23T14:30:00.000Z",
+      "accent": "violet"
+    }
+  ],
+  "insights": [
+    {
+      "title": "Sécurité et contrôle des systèmes",
+      "body": "Les sujets « Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit » et « Charles Ferguson, investisseur et actionnaire de Nvidia : « Jensen Huang est déconnecté de la réalité et son ego est tot » montrent que les capacités progressent avec des exigences accrues de contrôle, de traçabilité et de responsabilité."
+    },
+    {
+      "title": "Des choix structurants pour les organisations",
+      "body": "Les annonces autour de « « On a fait une erreur de facturation » : OpenAI corrige le tir, et vos quotas GPT-6.2 vont fondre jusqu’à 40 % plus vit » obligent les organisations à réévaluer leurs dépendances, leurs garanties et leurs priorités d’investissement."
+    },
+    {
+      "title": "Une adoption désormais observée dans ses effets",
+      "body": "Les signaux liés à « OpenRouter durcit son option Zero Data Retention après l'enquête de Dragos » et « Les prix de près d'un marchand sur deux échappent aux robots d'IA » déplacent l’attention de la démonstration technologique vers les conséquences concrètes et les conditions d’usage."
+    }
+  ],
+  "watchlist": [
+    "Les suites concrètes de « Après le faux départ de Jensen Huang de Nvidia, la guerre des puces entre les Etats-Unis et la Chine se durcit » et les confirmations publiées par les acteurs concernés.",
+    "Les suites concrètes de « Charles Ferguson, investisseur et actionnaire de Nvidia : « Jensen Huang est déconnecté de la réalité et son ego est tot » et les confirmations publiées par les acteurs concernés.",
+    "Les suites concrètes de « « On a fait une erreur de facturation » : OpenAI corrige le tir, et vos quotas GPT-6.2 vont fondre jusqu’à 40 % plus vit » et les confirmations publiées par les acteurs concernés."
+  ],
+  "audioUrl": null,
+  "audioMinutes": null,
+  "generatedAt": "2026-11-29T18:00:00.000Z"
+}
