@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-01",
+  "kind": "daily",
+  "dateLabel": "1 décembre 2026",
+  "weekday": "Mardi",
+  "editionNumber": 214,
+  "readingMinutes": 4,
+  "dek": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
+      "originalTitle": "IA : Anthropic assure avoir ralenti le rythme de développement de son nouveau modèle pour davantage vérifier sa sécurité",
+      "summary": "Ce report est prévu jusqu’à janvier 2027, fait savoir le PDG de l’entreprise, Dario Amodei, qui précise que cette décision n’est pas liée à des incidents. Le groupe procédera ensuite à une évaluation pour décider d’une éventuelle prolongation.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/01/ia-anthropic-annonce-ralentir-de-six-semaines-le-rythme-de-developpement-de-son-nouveau-modele_6816814_4408996.html",
+      "publishedAt": "2026-12-01T01:41:27.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour impo",
+      "originalTitle": "« La seule façon de garantir que tout le monde respecte les règles » : Dario Amodei déroule ses cinq principes pour imposer un rythme aux géants de l’IA",
+      "summary": "Le patron d'Anthropic a publié ce lundi 30 novembre la suite de son essai « We Must Pace the Frontier ». Il y propose cinq principes pour une loi encadrant les modèles d'IA les plus avancés.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2388089-la-seule-facon-de-garantir-que-tout-le-monde-respecte-les-regles-dario-amodei-deroule-ses-cinq-principes-pour-imposer-un-rythme-aux-geants-de-lia.html",
+      "publishedAt": "2026-11-30T16:35:28.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec « des outils assistés par l’IA »",
+      "originalTitle": "Au Canada, le gouvernement dit avoir été victime d’une cyberattaque menée avec « des outils assistés par l’IA »",
+      "summary": "La ministre des affaires étrangères a notamment fait état d’une « faille de cybersécurité » portant atteinte au portail de contrôle des licences d’exportations d’armes.",
+      "source": "Le Monde IA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.lemonde.fr/international/article/2026/12/01/au-canada-le-gouvernement-dit-avoir-ete-victime-d-une-cyberattaque-menee-avec-l-aide-de-l-ia_6816979_3210.html",
+      "publishedAt": "2026-12-01T04:25:26.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-01T07:00:13.520Z"
+}
