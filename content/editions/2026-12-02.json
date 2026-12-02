@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-02",
+  "kind": "daily",
+  "dateLabel": "2 décembre 2026",
+  "weekday": "Mercredi",
+  "editionNumber": 215,
+  "readingMinutes": 4,
+  "dek": "Robert Reich : « Donald Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Robert Reich : « Donald Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+      "originalTitle": "Robert Reich : « Donald Trump a fait passer la Bourse et sa propre fortune avant la sécurité nationale »",
+      "summary": "Pour l’ancien secrétaire au travail de Bill Clinton, ce que la démission puis la réintégration au sein de Nvidia de son PDG, Jensen Huang, raconte, c’est qu’aujourd’hui, aux Etats-Unis, si vous êtes très riche, très bien introduit et essentiel au marché boursier, vous bénéficiez d’un passe-droit pour enfreindre la loi.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/01/robert-reich-trump-a-fait-passer-la-bourse-et-sa-propre-fortune-avant-la-securite-nationale_6817257_3232.html",
+      "publishedAt": "2026-12-01T17:00:04.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+      "originalTitle": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+      "summary": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes bloquées en cybersécurité et en biologie sont confiées à des modèles plus anciens, et Mythos 5.2, le même modèle sans ces barrières, est réservé aux organisations vérifiées. Google a d'abord réservé Gemini 4 Argon à des spécialistes de la cyberdéfense, et OpenAI a renoncé à GPT-6.1 Astra. Le 30 novembre, Dario Amodei a annoncé le report à janvier du pré-entraînement du prochain modèle d'Anthropic et réclamé une loi fédérale avec audits et délais obligatoires. OpenAI est revenu le même jour sur la pause de onze jours de l'entraînement de ses modèles les plus puissants, décidée en septembre. Des développeurs accusent Claude de saboter leurs projets, ce qu'Anthropic conteste. En juin, l'entreprise dégradait sans le signaler les réponses.",
+      "source": "ActuIA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+      "publishedAt": "2026-12-01T17:40:00.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "OpenAI préférerait « ne jamais créer de superintelligence » plutôt que de perdre le contrôle, et veut brider ses IA avec",
+      "originalTitle": "OpenAI préférerait « ne jamais créer de superintelligence » plutôt que de perdre le contrôle, et veut brider ses IA avec un « QI »",
+      "summary": "Dans un texte signé par Sam Altman et Greg Brockman, OpenAI propose des règles communes pour limiter l'avance que les IA pourraient prendre sur les humains. L'entreprise, qui a mis en pause l'entraînement de ses IA les plus puissantes en septembre, appelle les autres laboratoires à adopter les mêmes règles.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2388633-openai-prefererait-ne-jamais-creer-de-superintelligence-plutot-que-de-perdre-le-controle-et-veut-brider-ses-ia-avec-un-qi.html",
+      "publishedAt": "2026-12-01T11:44:00.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-02T07:00:13.819Z"
+}
