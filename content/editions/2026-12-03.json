@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-03",
+  "kind": "daily",
+  "dateLabel": "3 décembre 2026",
+  "weekday": "Jeudi",
+  "editionNumber": 216,
+  "readingMinutes": 4,
+  "dek": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+      "originalTitle": "Emmanuel Macron appelle à réduire la forte dépendance de l’Europe envers Nvidia",
+      "summary": "Alors que le géant américain fait face à un scandale impliquant son patron, le président français a assuré qu’il n’y avait « aucun risque de sécurité [avec Nvidia] en ce qui concernait la France ».",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/01/emmanuel-macron-appelle-a-reduire-la-forte-dependance-de-l-europe-envers-nvidia_6817281_823448.html",
+      "publishedAt": "2026-12-01T19:21:52.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "L’IA de Tesla et SpaceX a passé trois heures à jouer à Diablo 4 avec des humains, et c’est moins anecdotique qu’il n’y p",
+      "originalTitle": "L’IA de Tesla et SpaceX a passé trois heures à jouer à Diablo 4 avec des humains, et c’est moins anecdotique qu’il n’y paraît",
+      "summary": "Le 1er décembre 2026, Tesla et SpaceX ont diffusé en direct une IA baptisée Groktimus en train de jouer à Diablo 4, au clavier et à la souris. Derrière la démonstration un peu folklorique, il y a l'un des problèmes les plus durs pour les agents IA : réagir en temps réel à ce qui se passe à l'écran.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/pop-culture/2389631-lia-de-tesla-et-spacex-a-passe-trois-heures-a-jouer-a-diablo-4-avec-des-humains-et-cest-moins-anecdotique-quil-ny-parait.html",
+      "publishedAt": "2026-12-02T10:01:14.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
+      "originalTitle": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
+      "summary": "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du code source sur GitHub, peut-être avec l'aide d'agents d'IA. L'incident porte en interne le nom de Project Granite. D'après le Handelsblatt, SAP a restreint l'accès à GitHub, arrêté des traitements automatiques et remplacé ses clés de signature, et ses développeurs ont été invités à passer leurs archives au crible. À ce stade, SAP n'a trouvé, assure-t-il, aucune preuve d'accès non autorisé aux données métier de ses clients. Il ne précise ni les dépôts touchés ni si du code modifié a pu être livré. SAP publie sur GitHub des outils, des exemples et des projets open source utilisés par les développeurs de son écosystème. Le 29 avril, quatre paquets npm servant au développement sur SAP ont été piégés pendant quelques heures, et le code m.",
+      "source": "ActuIA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
+      "publishedAt": "2026-12-01T17:16:14.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-03T07:00:15.376Z"
+}
