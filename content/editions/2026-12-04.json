@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-04",
+  "kind": "daily",
+  "dateLabel": "4 décembre 2026",
+  "weekday": "Vendredi",
+  "editionNumber": 217,
+  "readingMinutes": 4,
+  "dek": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia o",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia o",
+      "originalTitle": "« J’aurais dû être plus prudent » : bousculé par les sénateurs américains, Jensen Huang reconnaît que les puces Nvidia ont fait l’objet d’un trafic vers la Chine",
+      "summary": "Entendu par la commission bancaire du Sénat alors que le scandale d’adultère et d’espionnage qui secoue l’entreprise est en passe de devenir une affaire d’Etat et de sécurité nationale, le PDG a admis l’existence d’une contrebande mais nié avoir été informé d’un quelconque risque.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/j-aurais-du-etre-plus-prudent-bouscule-par-les-senateurs-americains-jensen-huang-reconnait-que-les-puces-nvidia-ont-fait-l-objet-d-un-trafic-vers-la-chine_6818173_3210.html",
+      "publishedAt": "2026-12-04T04:28:26.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Le chiffrement en ébullition : la NSA sonne l’alarme, et en 24 heures Cloudflare, WireGuard et Solana avancent leur cale",
+      "originalTitle": "Le chiffrement en ébullition : la NSA sonne l’alarme, et en 24 heures Cloudflare, WireGuard et Solana avancent leur calendrier d’urgence",
+      "summary": "Cloudflare veut avoir entièrement basculé vers la cryptographie post-quantique fin 2027, deux ans plus tôt que prévu, a annoncé l'entreprise ce jeudi 3 décembre 2026. Solana a lui aussi avancé son calendrier, et WireGuard prépare une version 2 de son protocole, après une alerte du gouvernement américain publiée mercredi.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme-et-en-24-heures-cloudflare-wireguard-et-solana-avancent-leur-calendrier-durgence.html",
+      "publishedAt": "2026-12-03T16:13:28.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+      "originalTitle": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+      "summary": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. Le rapport Snabe, endossé par le sommet, propose une maison de conception de puces financée par les industriels, avec des engagements attendus au deuxième trimestre 2027 et des premières puces en 2028. Emmanuel Macron veut une préférence européenne dans les achats publics et privés.",
+      "source": "ActuIA",
+      "category": "Actualité IA",
+      "url": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+      "publishedAt": "2026-12-03T03:54:39.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-04T07:00:13.773Z"
+}
