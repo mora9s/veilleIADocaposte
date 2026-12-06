@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-06",
+  "kind": "daily",
+  "dateLabel": "6 décembre 2026",
+  "weekday": "Dimanche",
+  "editionNumber": 219,
+  "readingMinutes": 4,
+  "dek": "Quel est l’impact écologique des data centers ? Comprendre en trois minutes",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Quel est l’impact écologique des data centers ? Comprendre en trois minutes",
+      "originalTitle": "Quel est l’impact écologique des data centers ? Comprendre en trois minutes",
+      "summary": "La France compte 343 centres de données et projette d’en faire construire 82 nouveaux, d’après une enquête du « Monde » menée avec Investigate Europe, Hubblo et Data for Good. De nouvelles constructions qui interrogent sur leur impact environnemental.",
+      "source": "Le Monde IA",
+      "category": "Infrastructure IA",
+      "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/04/quel-est-l-impact-ecologique-des-data-centers-comprendre-en-trois-minutes_6818182_6176283.html",
+      "publishedAt": "2026-12-04T13:23:11.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+      "originalTitle": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+      "summary": "[TRIBUNE] Les assistants d’IA lisent désormais nos comptes et commencent à payer pour nous. Reste à savoir jusqu’où se fier à leurs réponses, et qui portera la responsabilité de leurs actes, estime Tony Phe, CTPO de Panoply.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+      "publishedAt": "2026-12-05T14:03:00.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Une attaque contre la cryptographie est possible en théorie pour le moment",
+      "originalTitle": "Une attaque contre la cryptographie est possible… en théorie pour le moment",
+      "summary": "Fin novembre, la société Anthropic a présenté un algorithme pour résoudre un problème mathématique figurant au cœur des protocoles de sécurité. Or, cet outil est destiné à tourner sur des ordinateurs quantiques, qui doivent, à terme, réaliser des opérations jusque-là impossibles pour les supercalculateurs actuels.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/sciences/article/2026/12/04/une-attaque-contre-la-cryptographie-est-possible-en-theorie-pour-le-moment_6818239_1650684.html",
+      "publishedAt": "2026-12-04T13:00:01.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-06T07:00:14.172Z"
+}
