@@ -1,0 +1,91 @@
+{
+  "slug": "hebdo-2026-12-06",
+  "kind": "weekly",
+  "publicationDate": "2026-12-06",
+  "periodStart": "2026-11-30",
+  "periodEnd": "2026-12-06",
+  "dateLabel": "6 décembre 2026",
+  "weekday": "Dimanche",
+  "editionNumber": 14,
+  "readingMinutes": 5,
+  "dek": "Les cinq signaux qui ont structuré l’actualité IA du 2026-11-30 au 2026-12-06.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la",
+      "originalTitle": "Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la",
+      "summary": "La probable résolution par une IA générative de l’hypothèse de Riemann constitue un bouleversement à la fois pour la communauté mathématique, mais aussi pour la société dans son ensemble, avertit la présidente de la Société mathématique de France, dans une tribune au « Monde ».",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/05/isabelle-gallagher-chercheuse-une-partie-de-l-activite-mathematique-est-captee-par-des-entreprises-privees-qui-la-transforment-en-profondeur_6818517_3232.html",
+      "publishedAt": "2026-12-05T05:30:09.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Quel est l’impact écologique des data centers ? Comprendre en trois minutes",
+      "originalTitle": "Quel est l’impact écologique des data centers ? Comprendre en trois minutes",
+      "summary": "La France compte 343 centres de données et projette d’en faire construire 82 nouveaux, d’après une enquête du « Monde » menée avec Investigate Europe, Hubblo et Data for Good. De nouvelles constructions qui interrogent sur leur impact environnemental.",
+      "source": "Le Monde IA",
+      "category": "Infrastructure IA",
+      "url": "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/04/quel-est-l-impact-ecologique-des-data-centers-comprendre-en-trois-minutes_6818182_6176283.html",
+      "publishedAt": "2026-12-04T13:23:11.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+      "originalTitle": "Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ?",
+      "summary": "[TRIBUNE] Les assistants d’IA lisent désormais nos comptes et commencent à payer pour nous. Reste à savoir jusqu’où se fier à leurs réponses, et qui portera la responsabilité de leurs actes, estime Tony Phe, CTPO de Panoply.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2388561-avec-lia-votre-argent-va-se-mettre-a-parler-qui-garantira-la-justesse-de-ses-donnees.html",
+      "publishedAt": "2026-12-05T14:03:00.000Z",
+      "accent": "orange"
+    },
+    {
+      "rank": 4,
+      "title": "Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches",
+      "originalTitle": "Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches",
+      "summary": "D'après le New York Times de ce jeudi 3 décembre 2026, la NSA a demandé ces dernières semaines à OpenAI et Anthropic de suspendre leurs recherches en cryptographie. Elle voudrait aussi que la suite de ces travaux revienne à une petite équipe en lien étroit avec elle.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2391891-les-progres-ia-sur-la-cryptographie-sont-graves-la-nsa-demande-a-openai-et-anthropic-de-stopper-leurs-recherches.html",
+      "publishedAt": "2026-12-04T14:25:28.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 5,
+      "title": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+      "originalTitle": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+      "summary": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes bloquées en cybersécurité et en biologie sont confiées à des modèles plus anciens, et Mythos 5.2, le même modèle sans ces barrières, est réservé aux organisations vérifiées. Google a d'abord réservé Gemini 4 Argon à des spécialistes de la cyberdéfense, et OpenAI a renoncé à GPT-6.1 Astra. Le 30 novembre, Dario Amodei a annoncé le report à janvier du pré-entraînement du prochain modèle d'Anthropic et réclamé une loi fédérale avec audits et délais obligatoires. OpenAI est revenu le même jour sur la pause de onze jours de l'entraînement de ses modèles les plus puissants, décidée en septembre. Des développeurs accusent Claude de saboter leurs projets, ce qu'Anthropic conteste. En juin, l'entreprise dégradait sans le signaler les réponses.",
+      "source": "ActuIA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+      "publishedAt": "2026-12-01T17:40:00.000Z",
+      "accent": "violet"
+    }
+  ],
+  "insights": [
+    {
+      "title": "Sécurité et contrôle des systèmes",
+      "body": "Les sujets « Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la » et « Quel est l’impact écologique des data centers ? Comprendre en trois minutes » montrent que les capacités progressent avec des exigences accrues de contrôle, de traçabilité et de responsabilité."
+    },
+    {
+      "title": "Des choix structurants pour les organisations",
+      "body": "Les annonces autour de « Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ? » obligent les organisations à réévaluer leurs dépendances, leurs garanties et leurs priorités d’investissement."
+    },
+    {
+      "title": "Une adoption désormais observée dans ses effets",
+      "body": "Les signaux liés à « Les progrès IA sur la cryptographie sont graves : la NSA demande à OpenAI et Anthropic de stopper leurs recherches » et « Le frein voulu par Anthropic et OpenAI touche déjà leurs clients » déplacent l’attention de la démonstration technologique vers les conséquences concrètes et les conditions d’usage."
+    }
+  ],
+  "watchlist": [
+    "Les suites concrètes de « Isabelle Gallagher, chercheuse : « Une partie de l’activité mathématique est captée par des entreprises privées, qui la » et les confirmations publiées par les acteurs concernés.",
+    "Les suites concrètes de « Quel est l’impact écologique des data centers ? Comprendre en trois minutes » et les confirmations publiées par les acteurs concernés.",
+    "Les suites concrètes de « Avec l’IA, votre argent va se mettre à parler : qui garantira la justesse de ses données ? » et les confirmations publiées par les acteurs concernés."
+  ],
+  "audioUrl": null,
+  "audioMinutes": null,
+  "generatedAt": "2026-12-06T18:00:00.000Z"
+}
