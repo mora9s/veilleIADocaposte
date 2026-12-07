@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-07",
+  "kind": "daily",
+  "dateLabel": "7 décembre 2026",
+  "weekday": "Lundi",
+  "editionNumber": 220,
+  "readingMinutes": 4,
+  "dek": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+      "originalTitle": "Elle fait tourner des IA géantes sans faire exploser la facture, c’est quoi une mixture of experts ?",
+      "summary": "Elle équipe aujourd'hui la plupart des grands modèles d'IA à poids ouverts, de Mistral à DeepSeek en passant par OpenAI. L'architecture « mixture of experts » permet de faire grossir un modèle sans que son coût de calcul augmente autant.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
+      "publishedAt": "2026-12-06T13:01:00.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses centres de données",
+      "originalTitle": "Data centers : dans l’Essonne, les millions d’euros de l’opérateur Data4 pour faire accepter ses centres de données",
+      "summary": "« Black-out : la face cachée des data centers » (5/5). A Marcoussis, l’opérateur Data4 a versé plus de 2 millions d’euros depuis 2020 pour financer équipements publics, projets municipaux et festival. Un soutien précieux pour la commune, mais insuffisant pour tarir les critiques des riverains confrontés aux nuisances sonores du campus.",
+      "source": "Le Monde IA",
+      "category": "Infrastructure IA",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html",
+      "publishedAt": "2026-12-05T12:00:03.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique",
+      "originalTitle": "En Finlande, les propos d’Alexander Stubb en défense des data centers font polémique",
+      "summary": "En plein scandale impliquant la filiale finlandaise de Google, les militants d’une organisation environnementale ont appelé à manifester dimanche 6 décembre, devant le palais présidentiel, où auront lieu les célébrations de l’indépendance.",
+      "source": "Le Monde IA",
+      "category": "Infrastructure IA",
+      "url": "https://www.lemonde.fr/international/article/2026/12/05/en-finlande-les-propos-d-alexander-stubb-en-defense-des-data-centers-font-polemique_6818544_3210.html",
+      "publishedAt": "2026-12-05T10:00:15.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-07T07:00:15.385Z"
+}
