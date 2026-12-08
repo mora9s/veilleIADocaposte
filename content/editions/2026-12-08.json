@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-08",
+  "kind": "daily",
+  "dateLabel": "8 décembre 2026",
+  "weekday": "Mardi",
+  "editionNumber": 221,
+  "readingMinutes": 4,
+  "dek": "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulné",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulné",
+      "originalTitle": "« Une coupure temporaire d’Internet pourrait devoir être envisagée si trop de systèmes essentiels étaient déclarés vulnérables »",
+      "summary": "Des membres de l’équipe cybersécurité et cryptographie de Télécom Paris alertent, dans une tribune au « Monde », sur les dangers que fait peser l’intelligence artificielle sur la sécurité de la cryptologie, clé de voûte des échanges numériques.",
+      "source": "Le Monde IA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/08/une-coupure-temporaire-d-internet-pourrait-devoir-etre-envisagee-si-trop-de-systemes-essentiels-etaient-declares-vulnerables_6819431_3232.html",
+      "publishedAt": "2026-12-08T06:00:03.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
+      "originalTitle": "Meta lance Muse en France : on a testé l’agent IA qui impressionne les États-Unis",
+      "summary": "Quelques jours après OpenAI et ses dots, Meta lance Muse en France. Le service prend la forme d'un assistant qui vous envoie des messages et utilise vos applications à votre place. Meta a plusieurs avantages sur la concurrence : un Muse peut accéder à vos mails, iMessage ou WhatsApp sans passer par des connecteurs MCP, est directement joignable via WhatsApp et, surtout, fonctionne sans abonnement payant.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2394503-meta-lance-muse-en-france-on-a-teste-lagent-ia-qui-impressionne-les-etats-unis.html",
+      "publishedAt": "2026-12-07T14:00:15.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "« On a le devoir de réfléchir aux risques de l’IA » : les jeunes ingénieurs en intelligence artificielle confrontés aux",
+      "originalTitle": "« On a le devoir de réfléchir aux risques de l’IA » : les jeunes ingénieurs en intelligence artificielle confrontés aux enjeux éthiques",
+      "summary": "Effets sur l’emploi, l’écologie, l’apprentissage, la sécurité Les étudiants et jeunes ingénieurs spécialisés dans l’intelligence artificielle sont aux premières loges des questionnements posés par la course au développement de ces technologies. Les établissements cherchent également comment se positionner.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/campus/article/2026/12/08/on-a-le-devoir-de-reflechir-aux-risques-de-l-ia-les-jeunes-ingenieurs-en-intelligence-artificielle-confrontes-aux-enjeux-ethiques_6819423_4401467.html",
+      "publishedAt": "2026-12-08T05:30:21.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-08T07:00:13.572Z"
+}
