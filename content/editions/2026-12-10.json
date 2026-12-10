@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-10",
+  "kind": "daily",
+  "dateLabel": "10 décembre 2026",
+  "weekday": "Jeudi",
+  "editionNumber": 223,
+  "readingMinutes": 4,
+  "dek": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
+      "originalTitle": "IA : un demi-litre d’eau utilisé pour 40 à 75 requêtes, OpenAI dévoile l’empreinte environnementale de ChatGPT",
+      "summary": "Une étude de l’entreprise américaine, qui ne permet pas néanmoins de mesurer un impact écologique réel, révèle qu’une demande adressée à l’agent conversationnel d’intelligence artificielle de l’entreprise consomme également, en moyenne, 2,9 wattheures d’électricité, soit l’équivalent d’un peu plus de deux minutes de télévision.",
+      "source": "Le Monde IA",
+      "category": "Modèles / agents",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/10/un-demi-litre-d-eau-utilise-pour-40-a-75-requetes-openai-devoile-l-empreinte-environnementale-de-chatgpt_6819982_4408996.html",
+      "publishedAt": "2026-12-10T01:24:17.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
+      "originalTitle": "Microsoft alerte sur le « neuralese » : un code illisible pour les humains que les agents IA utiliseraient entre eux",
+      "summary": "Dans un long texte publié le 8 décembre 2026, Brad Smith, président de Microsoft, demande au Congrès américain de voter une loi sur la sécurité de l'IA dès 2027. Parmi les signaux d'alerte qu'il cite figure le neuralese, un mode de communication entre agents IA que les humains ne parviennent pas à comprendre.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2396227-microsoft-alerte-sur-le-neuralese-un-code-illisible-pour-les-humains-que-les-agents-ia-utiliseraient-entre-eux.html",
+      "publishedAt": "2026-12-09T10:11:14.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+      "originalTitle": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+      "summary": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome, son trafic venu de navigateurs configurés en français a été multiplié par 4,6 en France le jour même, sans base absolue publiée. Un sondage We Are Social et Kantar mené en septembre trouve 25 % de Français prêts à confier à une IA tout ou partie de leurs décisions d'achat, 47 % chez les 18-24 ans ; la question porte sur la décision, que Muse laisse à l'utilisateur avant de payer. L'agent achète en passant par les pages des sites, ne signe qu'une partie de ses requêtes avec Web Bot Auth, et Amazon l'a bloqué aux États-Unis en septembre. Ni DataDome ni Forter ne publient la part de ses visites qui aboutit à un ac.",
+      "source": "ActuIA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
+      "publishedAt": "2026-12-09T12:45:00.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-10T07:00:13.807Z"
+}
