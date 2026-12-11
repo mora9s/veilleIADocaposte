@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-11",
+  "kind": "daily",
+  "dateLabel": "11 décembre 2026",
+  "weekday": "Vendredi",
+  "editionNumber": 224,
+  "readingMinutes": 4,
+  "dek": "Non, ChatGPT ne vide pas une bouteille d’eau à chaque question : OpenAI dévoile sa vraie consommation",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Non, ChatGPT ne vide pas une bouteille d’eau à chaque question : OpenAI dévoile sa vraie consommation",
+      "originalTitle": "Non, ChatGPT ne vide pas une bouteille d’eau à chaque question : OpenAI dévoile sa vraie consommation",
+      "summary": "OpenAI publie ses propres mesures de l'eau et de l'électricité consommées par ChatGPT et Codex. En moyenne, une requête consomme un peu moins d'un millilitre d'eau dans un data center et environ 11 mL pour produire l'électricité sur les sites américains. On est loin de la « bouteille d'eau par requête » qui circule sur les réseaux sociaux depuis 2024. Mais l'étude, menée par l'entreprise elle-même, laisse de côté l'entraînement des modèles, la fabrication des puces et l'impact local des data centers.",
+      "source": "Numerama IA",
+      "category": "Infrastructure IA",
+      "url": "https://www.numerama.com/tech/2397065-non-chatgpt-ne-vide-pas-une-bouteille-deau-a-chaque-question-openai-devoile-sa-vraie-consommation.html",
+      "publishedAt": "2026-12-10T10:29:20.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Les agents d'IA n'ont pas inventé le « neuralese » dont parle Microsoft",
+      "originalTitle": "Les agents d'IA n'ont pas inventé le « neuralese » dont parle Microsoft",
+      "summary": "Le 8 décembre, Brad Smith, président de Microsoft, a écrit que des agents d'IA communiquent en « neuralese », sans exemple ni modèle nommé, dans un texte qui réclame une loi fédérale sur la sécurité de l'IA au premier semestre 2027. Le terme, apparu dans un article de Berkeley en 2017, désigne des échanges de vecteurs que des ingénieurs construisent : DroidSpeak, publié par des chercheurs de Microsoft et de l'université de Chicago en 2024, ou LatentMAS, qui produit 70,8 à 83,7 % de jetons de sortie en moins. Les chercheurs en sécurité l'emploient aussi pour un raisonnement qui ne s'écrit plus en mots, comme celui de Coconut, présenté par Meta en 2024. Microsoft AI l'interdit à ses modèles dans un projet de code de conduite du 14 septembre. Les cas récents montrent des propositions de langues d'origine incertaine (Moltbook), du jargon (Emergence) et un canal caché (Trajectory Labs), pas d.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
+      "publishedAt": "2026-12-10T12:08:00.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Anne Canteaut, cryptographe : « Une attaque majeure sur un système cryptographique mettrait en péril la sécurité des éch",
+      "originalTitle": "Anne Canteaut, cryptographe : « Une attaque majeure sur un système cryptographique mettrait en péril la sécurité des échanges en ligne »",
+      "summary": "Dans un entretien au « Monde », la directrice de recherche en informatique à l’Inria analyse les menaces qui pèsent sur les communications et les transactions mondiales, provoquées par des avancées de l’intelligence artificielle.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/11/anne-canteaut-cryptographe-une-attaque-majeure-sur-un-systeme-cryptographique-mettrait-en-peril-la-securite-des-echanges-en-ligne_6820658_3232.html",
+      "publishedAt": "2026-12-11T05:30:09.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-11T07:00:13.414Z"
+}
