@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-12",
+  "kind": "daily",
+  "dateLabel": "12 décembre 2026",
+  "weekday": "Samedi",
+  "editionNumber": 225,
+  "readingMinutes": 4,
+  "dek": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+      "originalTitle": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+      "summary": "L’Etat fédéral a trois mois pour traquer ses failles de sécurité, les risques ayant augmenté ces derniers mois avec les progrès fulgurants de l’intelligence artificielle.",
+      "source": "Le Monde IA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+      "publishedAt": "2026-12-12T03:16:38.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Google lance les minis, des « employés IA » avec leur propre adresse mail pour contrer dots et Muse",
+      "originalTitle": "Google lance les minis, des « employés IA » avec leur propre adresse mail pour contrer dots et Muse",
+      "summary": "Après dots chez OpenAI et Muse chez Meta, Google présente les minis, des agents IA spécialisés intégrés à Google Workspace. Contrairement à Gemini Spark, son agent personnel toujours absent d'Europe (et renommé « Tâches »), les minis visent les entreprises : il s'agit de mini salariés avec leurs propres comptes et adresses mail.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2397201-google-lance-les-minis-des-employes-ia-avec-leur-propre-adresse-mail-pour-contrer-dots-et-muse.html",
+      "publishedAt": "2026-12-10T10:39:27.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+      "originalTitle": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
+      "summary": "Après les incidents révélés cet été, où des agents d'OpenAI ont pénétré Hugging Face et des modèles d'Anthropic trois organisations, la Commission européenne prépare contre les deux laboratoires des procédures formelles au titre de l'AI Act, selon Bloomberg. Le texte permet d'exiger l'accès aux poids des modèles ou leur retrait du marché européen et prévoit des amendes jusqu'à 3 % du chiffre d'affaires mondial ; il exclut toutefois les activités de test, sur lesquelles le dossier peut buter.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+      "publishedAt": "2026-12-11T12:38:00.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-12T07:00:14.669Z"
+}
