@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-13",
+  "kind": "daily",
+  "dateLabel": "13 décembre 2026",
+  "weekday": "Dimanche",
+  "editionNumber": 226,
+  "readingMinutes": 4,
+  "dek": "Anthropic lance Claude Duet, son agent IA, dans 150 pays sauf en Europe",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Anthropic lance Claude Duet, son agent IA, dans 150 pays sauf en Europe",
+      "originalTitle": "Anthropic lance Claude Duet, son agent IA, dans 150 pays… sauf en Europe",
+      "summary": "Après une période de test sur invitation, Anthropic lance enfin Claude Duet, son agent IA, dans plus de 150 pays. À la différence des dots (ChatGPT), de Muse (Meta) et de Grok Bot (SpaceXSI), Claude Duet passe par une application distincte de Claude. Seul problème : l'Europe est exclue du lancement.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2398949-anthropic-lance-claude-duet-son-agent-ia-dans-150-pays-sauf-en-europe.html",
+      "publishedAt": "2026-12-11T08:44:21.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Anthropic estime que son modèle interne Model 7 franchit son seuil de R&D automatisée",
+      "originalTitle": "Anthropic estime que son modèle interne Model 7 franchit son seuil de R&D automatisée",
+      "summary": "Anthropic estime que Model 7, son meilleur modèle, franchit le seuil de R&D automatisée de sa politique de sûreté. Le 10 décembre, elle a fait passer de « faible » à « incertain » le risque de catastrophe lié à l'automatisation de sa recherche en IA ; celui du désalignement, toujours noté « faible », a augmenté. L'entreprise invoque aussi une sécurité des poids insuffisante chez tous les développeurs de modèles de pointe ; Model 7, dont même l'extension du déploiement interne est suspendue, ne sera pas proposé au public, et le prochain modèle ne sera pas pré-entraîné avant janvier, voire plus tard.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/",
+      "publishedAt": "2026-12-11T09:45:00.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "L’Europe du Nord met un coup de frein sur les data centers",
+      "originalTitle": "L’Europe du Nord met un coup de frein sur les data centers",
+      "summary": "Pour justifier les moratoires et les restrictions mises en place, les autorités des pays nordiques évoquent la nécessité de garantir la stabilité du réseau électrique, ainsi que l’intérêt stratégique de ces infrastructures.",
+      "source": "Le Monde IA",
+      "category": "Infrastructure IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
+      "publishedAt": "2026-12-12T05:30:17.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-13T07:00:14.992Z"
+}
