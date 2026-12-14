@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-14",
+  "kind": "daily",
+  "dateLabel": "14 décembre 2026",
+  "weekday": "Lundi",
+  "editionNumber": 227,
+  "readingMinutes": 4,
+  "dek": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+      "originalTitle": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+      "summary": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude Fable 5.2, pour un coût par tâche quatre fois moindre. Dans les tests d'OpenAI, il passe plus souvent outre un avertissement, et OpenAI durcit par défaut ses restrictions sur l'aide la plus risquée en cybersécurité, domaine où le modèle reste classé « Critical » comme ses deux prédécesseurs.",
+      "source": "ActuIA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+      "publishedAt": "2026-12-13T11:02:19.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Matchas glacés et drones autonomes : comment ces jeunes geeks de la DefTech bousculent l’armée française",
+      "originalTitle": "Matchas glacés et drones autonomes : comment ces jeunes geeks de la DefTech bousculent l’armée française",
+      "summary": "À la tête de start-up spécialisées dans la défense, des geeks dépoussièrent un secteur jusqu'ici dominé par une poignée de grandes entreprises.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2390299-we-suivant-ces-geeks-qui-incarnent-le-virage-tech-de-lindustrie-de-defense.html",
+      "publishedAt": "2026-12-12T13:01:00.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+      "originalTitle": "En Chine, les data centers abandonnés ou fonctionnant en sous-régime se multiplient",
+      "summary": "Equipés de puces d’entrée ou de milieu de gamme, des dizaines de centres de données construits par des villes ou des provinces sont incapables de suivre l’évolution des grands modèles d’IA. D’autres projets sont annulés, faute de financements.",
+      "source": "Le Monde IA",
+      "category": "Infrastructure IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/14/en-chine-les-data-centers-abandonnes-ou-fonctionnant-en-sous-regime-se-multiplient_6821523_3234.html",
+      "publishedAt": "2026-12-14T06:00:23.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-14T07:00:13.959Z"
+}
