@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-15",
+  "kind": "daily",
+  "dateLabel": "15 décembre 2026",
+  "weekday": "Mardi",
+  "editionNumber": 228,
+  "readingMinutes": 4,
+  "dek": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Ya",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Ya",
+      "originalTitle": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Yann LeCun pour l’avenir de l’IA",
+      "summary": "Un doctorant affirme avoir « entièrement résolu » JEPA, l’architecture sur laquelle mise Yann LeCun pour dépasser les limites des LLM, l'architecture derrière les outils comme ChatGPT ou Claude. L’annonce a même attiré l’attention du chercheur français. Mais que reste-t-il exactement à résoudre ?",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html",
+      "publishedAt": "2026-12-14T15:17:27.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Données confidentielles et relations amoureuses au travail : que dit le droit français ?",
+      "originalTitle": "Données confidentielles et relations amoureuses au travail : que dit le droit français ?",
+      "summary": "Après l’affaire Nvidia, le juriste Jean-Emmanuel Ray analyse dans sa chronique ce que risque un salarié à l’origine d’une fuite de données, notamment du fait d’une relation. Concernant la situation amoureuse ou familiale, c’est sur la question du conflit d’intérêts que la jurisprudence est la plus développée.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/vie-au-travail/article/2026/12/15/donnees-confidentielles-et-relations-amoureuses-au-travail-que-dit-le-droit-francais_6821774_6768900.html",
+      "publishedAt": "2026-12-15T05:00:12.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+      "originalTitle": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+      "summary": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la mémoire embarquée fixe la taille du modèle qu'une machine charge. Pour faire tourner un modèle existant, AMD (ROCm), Intel (Arc Pro, oneAPI) et Apple (MLX) offrent des voies documentées, et le processeur seul suffit ; pour entraîner un grand modèle, elles sont peu nombreuses : les accélérateurs Instinct d'AMD et les puces louées par Google et Amazon.",
+      "source": "ActuIA",
+      "category": "Produit / API",
+      "url": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
+      "publishedAt": "2026-12-14T09:25:15.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-15T07:00:13.978Z"
+}
