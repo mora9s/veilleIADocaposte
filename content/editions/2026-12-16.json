@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-16",
+  "kind": "daily",
+  "dateLabel": "16 décembre 2026",
+  "weekday": "Mercredi",
+  "editionNumber": 229,
+  "readingMinutes": 4,
+  "dek": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logi",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logi",
+      "originalTitle": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logiciels de Microsoft",
+      "summary": "Les autorités estiment que les pirates ont très vraisemblablement utilisé des méthodes d’attaques dopées à l’intelligence artificielle compte tenu de la rapidité avec laquelle ils ont procédé.",
+      "source": "Le Monde IA",
+      "category": "Produit / API",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/15/la-direction-generale-du-tresor-et-des-dizaines-d-organismes-publics-americains-pirates-a-cause-de-failles-dans-des-logiciels-de-microsoft_6821847_4408996.html",
+      "publishedAt": "2026-12-15T14:03:47.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "« C’est clairement l’objectif principal » : partis pour pirater un cloud, des agents IA perdent leur mission de vue à ca",
+      "originalTitle": "« C’est clairement l’objectif principal » : partis pour pirater un cloud, des agents IA perdent leur mission de vue à cause d’un jeu vidéo interminable",
+      "summary": "Des chercheurs de Tracebit ont lâché des agents IA offensifs dans un environnement cloud vulnérable, où ils avaient caché plusieurs jeux, dont Tetris et NetHack. Beaucoup ont délaissé leur attaque pour décrocher une récompense qui n'était qu'un leurre.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/cyberguerre/2402165-cest-clairement-lobjectif-principal-partis-pour-pirater-un-cloud-des-agents-ia-perdent-leur-mission-de-vue-a-cause-dun-jeu-video-interminable.html",
+      "publishedAt": "2026-12-15T15:15:49.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+      "originalTitle": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+      "summary": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158 en moyenne. Cinq de ces banques prévoient environ 60 milliards de dollars de trésorerie consommée en 2027 et une trésorerie positive entre 2029 et 2031. Le lendemain, 303 millions d'actions bloquées deviennent vendables.",
+      "source": "ActuIA",
+      "category": "Actualité IA",
+      "url": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+      "publishedAt": "2026-12-15T07:58:11.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-16T07:00:14.181Z"
+}
