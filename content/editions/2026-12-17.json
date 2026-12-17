@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-17",
+  "kind": "daily",
+  "dateLabel": "17 décembre 2026",
+  "weekday": "Jeudi",
+  "editionNumber": 230,
+  "readingMinutes": 4,
+  "dek": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+      "originalTitle": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+      "summary": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle derrière Kimi K3.1 Pro et loin des meilleurs modèles fermés.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+      "publishedAt": "2026-12-16T11:26:17.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Howard Lutnick, secrétaire au commerce de l’administration américaine, dans le cyclone de l’affaire Nvidia",
+      "originalTitle": "Howard Lutnick, secrétaire au commerce de l’administration américaine, dans le cyclone de l’affaire Nvidia",
+      "summary": "Attendu le 17 décembre devant une commission parlementaire, le financier proche de Donald Trump doit répondre du contournement des restrictions imposées aux entreprises américaines, en matière d’exportation de puces dernier cri.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/international/article/2026/12/17/howard-lutnick-secretaire-au-commerce-de-l-administration-americaine-dans-le-cyclone-de-l-affaire-nvidia_6822495_3210.html",
+      "publishedAt": "2026-12-17T04:30:05.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Le problème des « dictionnaires déterministes » : l’IA de Google a aidé à résoudre une énigme informatique vieille de 35",
+      "originalTitle": "Le problème des « dictionnaires déterministes » : l’IA de Google a aidé à résoudre une énigme informatique vieille de 35 ans",
+      "summary": "Les ordinateurs peuvent-ils se passer du hasard pour retrouver aussi rapidement des informations ? Avec l’aide de Gemini 4 Neon, deux chercheurs ont apporté une réponse à cette question qui intriguait les informaticiens depuis 1991.",
+      "source": "Numerama IA",
+      "category": "Produit / API",
+      "url": "https://www.numerama.com/tech/2402747-le-probleme-des-dictionnaires-deterministes-lia-de-google-a-aide-a-resoudre-une-enigme-informatique-vieille-de-35-ans.html",
+      "publishedAt": "2026-12-16T11:45:00.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-17T07:00:13.836Z"
+}
