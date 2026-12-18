@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-18",
+  "kind": "daily",
+  "dateLabel": "18 décembre 2026",
+  "weekday": "Vendredi",
+  "editionNumber": 231,
+  "readingMinutes": 4,
+  "dek": "Meta déploie Muse sur ses lunettes connectées mais la France est étrangement bloquée",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Meta déploie Muse sur ses lunettes connectées mais la France est étrangement bloquée",
+      "originalTitle": "Meta déploie Muse sur ses lunettes connectées… mais la France est étrangement bloquée",
+      "summary": "10 jours après avoir lancé Muse en Europe, Meta ajoute enfin son agent IA à ses lunettes connectées. Mais l'entreprise fait un choix curieux : seuls les États-Unis y ont droit.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2403453-meta-deploie-muse-sur-ses-lunettes-connectees-mais-la-france-est-etrangement-bloquee.html",
+      "publishedAt": "2026-12-17T11:19:04.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+      "originalTitle": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+      "summary": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA. La réforme européenne de 2024 prévoit d'échanger cette flexibilité contre un raccordement plus rapide ; les premiers pilotes dans des centres en exploitation sont prévus au premier semestre 2027.",
+      "source": "ActuIA",
+      "category": "Infrastructure IA",
+      "url": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+      "publishedAt": "2026-12-17T08:42:00.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce face aux questions pressantes des sénateurs américa",
+      "originalTitle": "Nvidia : les contre-feux d’Howard Lutnick, le secrétaire au commerce face aux questions pressantes des sénateurs américains",
+      "summary": "Ce proche de Trump est sur la sellette depuis que son administration a tardé à placer sur la liste rouge des entreprises étrangères la société Megaspeed, soupçonnée d’avoir été au cœur d’une vaste contrebande de puces dernier cri vers la Chine, impliquant la maîtresse du PDG de Nvidia.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/international/article/2026/12/18/scandale-nvidia-face-aux-questions-pressantes-des-senateurs-americains-les-contre-feux-du-secretaire-au-commerce-howard-lutnick_6822764_3210.html",
+      "publishedAt": "2026-12-18T05:00:10.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-18T07:00:13.350Z"
+}
