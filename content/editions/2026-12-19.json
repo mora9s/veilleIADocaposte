@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-19",
+  "kind": "daily",
+  "dateLabel": "19 décembre 2026",
+  "weekday": "Samedi",
+  "editionNumber": 232,
+  "readingMinutes": 4,
+  "dek": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+      "originalTitle": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+      "summary": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce qu'il décide en travaillant, et les entreprises qui le mesurent par transaction ou par processus déclarent plus souvent des retours à la hauteur de leurs attentes, 75 % contre 45 %.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+      "publishedAt": "2026-12-18T08:26:00.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+      "originalTitle": "Octave Klaba, fondateur d’OVHcloud : « On n’a pas d’autre choix que de maîtriser nos technologies en Europe »",
+      "summary": "Le président-directeur général du groupe français, reconnu comme un des leaders européens de l’hébergement pour les entreprises, lance ses propres modèles et services d’intelligence artificielle. Il y voit, explique-t-il dans un entretien au « Monde », un enjeu « d’indépendance stratégique ».",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/18/octave-klaba-fondateur-d-ovhcloud-on-n-a-pas-d-autre-choix-que-de-maitriser-nos-technologies-en-europe_6822782_3234.html",
+      "publishedAt": "2026-12-18T07:07:36.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "« On n’arrive même plus à dormir » : Claude a identifié 2,3 millions de pistes de recherche en biologie et Anthropic pro",
+      "originalTitle": "« On n’arrive même plus à dormir » : Claude a identifié 2,3 millions de pistes de recherche en biologie et Anthropic propose jusqu’à 100 millions de dollars pour les vérifier",
+      "summary": "En deux mois, des milliers d’agents IA (Claude) ont passé au crible des données biologiques accessibles à tous. Les chercheurs d’Anthropic en ont tiré 270 hypothèses. Ils proposent désormais de financer les laboratoires qui voudraient les vérifier.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html",
+      "publishedAt": "2026-12-18T10:15:59.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-19T07:00:13.527Z"
+}
