@@ -1,0 +1,91 @@
+{
+  "slug": "hebdo-2026-12-20",
+  "kind": "weekly",
+  "publicationDate": "2026-12-20",
+  "periodStart": "2026-12-14",
+  "periodEnd": "2026-12-20",
+  "dateLabel": "20 décembre 2026",
+  "weekday": "Dimanche",
+  "editionNumber": 16,
+  "readingMinutes": 5,
+  "dek": "Les cinq signaux qui ont structuré l’actualité IA du 2026-12-14 au 2026-12-20.",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+      "originalTitle": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+      "summary": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite. Le coût d'un agent dépend aussi de ce qu'il décide en travaillant, et les entreprises qui le mesurent par transaction ou par processus déclarent plus souvent des retours à la hauteur de leurs attentes, 75 % contre 45 %.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+      "publishedAt": "2026-12-18T08:26:00.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Meta déploie Muse sur ses lunettes connectées mais la France est étrangement bloquée",
+      "originalTitle": "Meta déploie Muse sur ses lunettes connectées mais la France est étrangement bloquée",
+      "summary": "10 jours après avoir lancé Muse en Europe, Meta ajoute enfin son agent IA à ses lunettes connectées. Mais l'entreprise fait un choix curieux : seuls les États-Unis y ont droit.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2403453-meta-deploie-muse-sur-ses-lunettes-connectees-mais-la-france-est-etrangement-bloquee.html",
+      "publishedAt": "2026-12-17T11:19:04.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+      "originalTitle": "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+      "summary": "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses propres tests, avec 41 points contre 32, et classe le modèle derrière Kimi K3.1 Pro et loin des meilleurs modèles fermés.",
+      "source": "ActuIA",
+      "category": "Modèles / agents",
+      "url": "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+      "publishedAt": "2026-12-16T11:26:17.000Z",
+      "accent": "orange"
+    },
+    {
+      "rank": 4,
+      "title": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logi",
+      "originalTitle": "La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logi",
+      "summary": "Les autorités estiment que les pirates ont très vraisemblablement utilisé des méthodes d’attaques dopées à l’intelligence artificielle compte tenu de la rapidité avec laquelle ils ont procédé.",
+      "source": "Le Monde IA",
+      "category": "Produit / API",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/15/la-direction-generale-du-tresor-et-des-dizaines-d-organismes-publics-americains-pirates-a-cause-de-failles-dans-des-logiciels-de-microsoft_6821847_4408996.html",
+      "publishedAt": "2026-12-15T14:03:47.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 5,
+      "title": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Ya",
+      "originalTitle": "« Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Ya",
+      "summary": "Un doctorant affirme avoir « entièrement résolu » JEPA, l’architecture sur laquelle mise Yann LeCun pour dépasser les limites des LLM, l'architecture derrière les outils comme ChatGPT ou Claude. L’annonce a même attiré l’attention du chercheur français. Mais que reste-t-il exactement à résoudre ?",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2401207-les-llm-sont-vraiment-la-mauvaise-voie-un-doctorant-affirme-avoir-entierement-resolu-jepa-le-grand-pari-de-yann-lecun-pour-lavenir-de-lia.html",
+      "publishedAt": "2026-12-14T15:17:27.000Z",
+      "accent": "violet"
+    }
+  ],
+  "insights": [
+    {
+      "title": "Sécurité et contrôle des systèmes",
+      "body": "Les sujets « Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre » et « Meta déploie Muse sur ses lunettes connectées mais la France est étrangement bloquée » montrent que les capacités progressent avec des exigences accrues de contrôle, de traçabilité et de responsabilité."
+    },
+    {
+      "title": "Des choix structurants pour les organisations",
+      "body": "Les annonces autour de « DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé » obligent les organisations à réévaluer leurs dépendances, leurs garanties et leurs priorités d’investissement."
+    },
+    {
+      "title": "Une adoption désormais observée dans ses effets",
+      "body": "Les signaux liés à « La direction générale du Trésor et des dizaines d’organismes publics américains piratés à cause de failles dans des logi » et « « Les LLM sont vraiment la mauvaise voie » : un doctorant affirme avoir « entièrement résolu » JEPA, le grand pari de Ya » déplacent l’attention de la démonstration technologique vers les conséquences concrètes et les conditions d’usage."
+    }
+  ],
+  "watchlist": [
+    "Les suites concrètes de « Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre » et les confirmations publiées par les acteurs concernés.",
+    "Les suites concrètes de « Meta déploie Muse sur ses lunettes connectées mais la France est étrangement bloquée » et les confirmations publiées par les acteurs concernés.",
+    "Les suites concrètes de « DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé » et les confirmations publiées par les acteurs concernés."
+  ],
+  "audioUrl": null,
+  "audioMinutes": null,
+  "generatedAt": "2026-12-20T18:00:00.000Z"
+}
