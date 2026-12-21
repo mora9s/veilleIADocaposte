@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-21",
+  "kind": "daily",
+  "dateLabel": "21 décembre 2026",
+  "weekday": "Lundi",
+  "editionNumber": 234,
+  "readingMinutes": 4,
+  "dek": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir",
+      "originalTitle": "« Je ne sais pas combien de temps il nous reste » : un responsable de Google DeepMind démissionne et appelle à ralentir le développement de l’IA",
+      "summary": "Après trois ans à la tête de l’équipe chargée de décrypter le fonctionnement des intelligences artificielles de Google DeepMind, Neel Nanda a annoncé sa démission. Le chercheur estime que les progrès de l’IA sont tels que les scientifiques pourraient bientôt perdre l’un de leurs principaux moyens de surveiller ces modèles.",
+      "source": "Numerama IA",
+      "category": "Actualité IA",
+      "url": "https://www.numerama.com/tech/2404871-je-ne-sais-pas-combien-de-temps-il-nous-reste-un-responsable-de-google-deepmind-demissionne-et-appelle-a-ralentir-le-developpement-de-lia.html",
+      "publishedAt": "2026-12-19T08:55:31.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
+      "originalTitle": "« L’un des grands défis de l’IA devrait être d’apprendre à faire mieux avec moins »",
+      "summary": "L’intelligence artificielle engloutit des sommes considérables, alors que la transition écologique peine à se financer. Elle réclame toujours plus d’énergie et d’eau, tandis que l’urgence climatique impose davantage de sobriété. N’est-il pas temps de changer de logiciel, s’interroge Stéphane Lauer, éditorialiste au « Monde », dans sa chronique.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/21/l-un-des-grands-defis-de-l-ia-devrait-etre-d-apprendre-a-faire-mieux-avec-moins_6823909_3232.html",
+      "publishedAt": "2026-12-21T04:00:10.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "A Sciences Po, l’éloge de l’esprit critique : « On nous met en garde contre le risque de tout soumettre aux IA »",
+      "originalTitle": "A Sciences Po, l’éloge de l’esprit critique : « On nous met en garde contre le risque de tout soumettre aux IA »",
+      "summary": "Face à la montée de l’intelligence artificielle, l’institution revendique former des élèves capables de douter et de prendre de la distance.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/campus/article/2026/12/20/a-sciences-po-l-eloge-de-l-esprit-critique-on-nous-met-en-garde-contre-le-risque-de-tout-soumettre-aux-ia_6823736_4401467.html",
+      "publishedAt": "2026-12-20T11:00:09.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-21T07:00:13.538Z"
+}
