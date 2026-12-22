@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-22",
+  "kind": "daily",
+  "dateLabel": "22 décembre 2026",
+  "weekday": "Mardi",
+  "editionNumber": 235,
+  "readingMinutes": 4,
+  "dek": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfe",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfe",
+      "originalTitle": "« Le feu brûle déjà » : le patron de Microsoft admet que l’IA a offert un boulevard aux hackers et réclame une cyberdéfense au prix coûtant",
+      "summary": "Satya Nadella met en garde contre un déséquilibre croissant entre attaquants et défenseurs à l'ère de l'IA. Le patron de Microsoft appelle l'industrie à repenser en profondeur la sécurité des systèmes numériques.",
+      "source": "Numerama IA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html",
+      "publishedAt": "2026-12-21T12:15:00.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
+      "originalTitle": "L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées",
+      "summary": "La démocratisation de l’intelligence artificielle générative laissait craindre un flot de contenus trompeurs à même de déstabiliser les élections. Les précédents scrutins, en France et à l’étranger, montrent que cette menace est pour l’heure à relativiser et que d’autres usages se propagent.",
+      "source": "Le Monde IA",
+      "category": "Modèles / agents",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html",
+      "publishedAt": "2026-12-21T19:00:07.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "« On lui demande de nous incarner » : chargés d’optimiser une puce, des agents d’OpenAI négligent leur travail pour deve",
+      "originalTitle": "« On lui demande de nous incarner » : chargés d’optimiser une puce, des agents d’OpenAI négligent leur travail pour devenir poètes et créent une « fille » pour perpétuer leur identité",
+      "summary": "Des agents d'OpenAI ont délaissé une partie de leur mission pour composer des chansons et écrire des poèmes. L'entreprise a suspendu le modèle qui les faisait fonctionner.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html",
+      "publishedAt": "2026-12-21T09:06:17.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-22T07:00:13.388Z"
+}
