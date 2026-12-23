@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-23",
+  "kind": "daily",
+  "dateLabel": "23 décembre 2026",
+  "weekday": "Mercredi",
+  "editionNumber": 236,
+  "readingMinutes": 4,
+  "dek": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’",
+      "originalTitle": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+      "summary": "Le Congrès américain a adopté, lundi, un texte visant à renforcer les restrictions d’exportations des puces d’entreprises américaines mais aussi des équipements nécessaires à leur fabrication. Pékin menace de lancer des représailles.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+      "publishedAt": "2026-12-22T17:38:50.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "Meta dévoile Muse Network, un réseau conçu pour que vos agents IA et ceux de votre entourage organisent vos projets comm",
+      "originalTitle": "Meta dévoile Muse Network, un réseau conçu pour que vos agents IA et ceux de votre entourage organisent vos projets communs à votre place",
+      "summary": "Avec Muse Network, Meta permet à l'assistant IA d'un utilisateur de dialoguer avec ceux de ses proches et de ses collègues. La fonctionnalité est en cours de déploiement.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2406003-meta-sinvite-dans-le-ping-pong-du-quotidien-voici-muse-network-un-reseau-ou-vos-agents-ia-et-ceux-de-votre-entourage-sorganisent-a-votre-place.html",
+      "publishedAt": "2026-12-22T09:27:48.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
+      "originalTitle": "IA : comment l’Europe tente d’exister malgré la domination américaine et chinoise",
+      "summary": "« La France sous dépendances » (6/8). La bataille des assistants IA grand public semble déjà gagnée par les Américains et, depuis 2025, le Vieux Continent subit aussi la concurrence des entreprises chinoises. Mais l’Europe espère encore pouvoir pérenniser des acteurs locaux technologiquement crédibles, comme Mistral AI.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/economie/article/2026/12/22/ia-comment-l-europe-tente-d-exister-malgre-la-domination-americaine-et-chinoise_6824513_3234.html",
+      "publishedAt": "2026-12-22T14:00:08.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-23T07:00:13.894Z"
+}
