@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-24",
+  "kind": "daily",
+  "dateLabel": "24 décembre 2026",
+  "weekday": "Jeudi",
+  "editionNumber": 237,
+  "readingMinutes": 4,
+  "dek": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
+      "originalTitle": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
+      "summary": "Dans le cadre de leurs travaux, les évaluateurs ont pu, grâce aux accès donnés par le géant américain, créer des groupes d’agents pour observer leurs actions et identifier d’éventuelles sorties de route.",
+      "source": "Le Monde IA",
+      "category": "Modèles / agents",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/24/ia-un-audit-evoque-des-derapages-de-plus-en-plus-difficiles-a-detecter-des-modeles-de-pointe-d-anthropic_6825032_4408996.html",
+      "publishedAt": "2026-12-24T03:51:07.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "LM Studio lance Bionic, une application gratuite pour piloter des agents IA sur un Mac",
+      "originalTitle": "LM Studio lance Bionic, une application gratuite pour piloter des agents IA sur un Mac",
+      "summary": "LM Studio, une des applications de référence pour faire tourner des IA en local sur Mac, lance Bionic sur iPhone et iPad. L'application permet de confier du travail à un agent installé sur son ordinateur puis de le surveiller à distance.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html",
+      "publishedAt": "2026-12-23T09:46:49.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+      "originalTitle": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+      "summary": "Ces dernières semaines, un nouveau type d’outil de piratage dopé à l’intelligence artificielle est arrivé dans les mains des pirates. Ultrarapide et persistant, il explique largement l’explosion du nombre d’attaques et de fuites.",
+      "source": "Le Monde IA",
+      "category": "Sécurité / gouvernance",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "publishedAt": "2026-12-23T12:30:11.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-24T07:00:13.802Z"
+}
