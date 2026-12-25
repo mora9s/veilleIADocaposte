@@ -1,0 +1,46 @@
+{
+  "slug": "2026-12-25",
+  "kind": "daily",
+  "dateLabel": "25 décembre 2026",
+  "weekday": "Vendredi",
+  "editionNumber": 238,
+  "readingMinutes": 4,
+  "dek": "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
+  "stories": [
+    {
+      "rank": 1,
+      "title": "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
+      "originalTitle": "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
+      "summary": "Un ballon, une peluche ou un camion à emballer avant ce soir ? Wrap Math, un site créé avec Muse, l'agent IA de Meta, calcule la quantité de papier à découper et vous guide étape par étape.",
+      "source": "Numerama IA",
+      "category": "Modèles / agents",
+      "url": "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html",
+      "publishedAt": "2026-12-24T09:43:00.000Z",
+      "accent": "blue"
+    },
+    {
+      "rank": 2,
+      "title": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
+      "originalTitle": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
+      "summary": "Après plusieurs mois de débats, et le succès d’un titre chanté par un personnage créé par l’IA, la Corée du Sud va passer le cap à partir du 4 janvier.",
+      "source": "Le Monde IA",
+      "category": "Actualité IA",
+      "url": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
+      "publishedAt": "2026-12-24T11:26:45.000Z",
+      "accent": "violet"
+    },
+    {
+      "rank": 3,
+      "title": "Les dérapages des modèles d’IA de pointe d’Anthropic de plus en plus difficiles à détecter",
+      "originalTitle": "Les dérapages des modèles d’IA de pointe d’Anthropic de plus en plus difficiles à détecter",
+      "summary": "Un institut de recherche en évaluation de l’IA a pu, grâce aux accès donnés par le géant américain, créer des groupes d’agents pour observer leurs actions et identifier d’éventuelles sorties de route.",
+      "source": "Le Monde IA",
+      "category": "Modèles / agents",
+      "url": "https://www.lemonde.fr/pixels/article/2026/12/24/les-derapages-des-modeles-d-ia-de-pointe-d-anthropic-de-plus-en-plus-difficiles-a-detecter_6825032_4408997.html",
+      "publishedAt": "2026-12-24T07:54:17.000Z",
+      "accent": "orange"
+    }
+  ],
+  "audioUrl": null,
+  "generatedAt": "2026-12-25T07:00:14.426Z"
+}
